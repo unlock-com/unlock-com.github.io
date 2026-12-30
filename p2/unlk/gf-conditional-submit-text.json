@@ -105,6 +105,41 @@
                     "source": "https://github.com/unlock-com/gf-conditional-submit-text/tree/1.0.2",
                     "issues": "https://github.com/unlock-com/gf-conditional-submit-text/issues"
                 }
+            },
+            {
+                "name": "unlk/gf-conditional-submit-text",
+                "version": "1.0.3",
+                "version_normalized": "1.0.3.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:unlock-com/gf-conditional-submit-text.git",
+                    "reference": "cff3ee76a8adfeb7ee8ef3e41724ae29c81af353"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/unlock-com/gf-conditional-submit-text/zipball/cff3ee76a8adfeb7ee8ef3e41724ae29c81af353",
+                    "reference": "cff3ee76a8adfeb7ee8ef3e41724ae29c81af353",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.3"
+                },
+                "time": "2026-12-30T09:38:28+00:00",
+                "type": "wordpress-plugin",
+                "license": [
+                    "GPLv3"
+                ],
+                "authors": [
+                    {
+                        "name": "Nikun Patel",
+                        "homepage": "https://www.linkedin.com/in/nikunpatel"
+                    }
+                ],
+                "description": "Gravity Forms - Conditional Submit Text",
+                "support": {
+                    "source": "https://github.com/unlock-com/gf-conditional-submit-text/tree/1.0.3",
+                    "issues": "https://github.com/unlock-com/gf-conditional-submit-text/issues"
+                }
             }
         ]
     }
