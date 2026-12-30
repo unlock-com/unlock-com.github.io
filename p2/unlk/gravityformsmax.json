@@ -805,6 +805,41 @@
                     "source": "https://github.com/unlock-com/gravityformsmax/tree/1.2.2",
                     "issues": "https://github.com/unlock-com/gravityformsmax/issues"
                 }
+            },
+            {
+                "name": "unlk/gravityformsmax",
+                "version": "1.2.3",
+                "version_normalized": "1.2.3.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:unlock-com/gravityformsmax.git",
+                    "reference": "16eca0507eff006a932b729f9d6b641fa0f8982f"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/unlock-com/gravityformsmax/zipball/16eca0507eff006a932b729f9d6b641fa0f8982f",
+                    "reference": "16eca0507eff006a932b729f9d6b641fa0f8982f",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.3"
+                },
+                "time": "2026-12-30T11:35:48+00:00",
+                "type": "wordpress-plugin",
+                "license": [
+                    "GPL-3.0"
+                ],
+                "authors": [
+                    {
+                        "name": "Nikun Patel",
+                        "homepage": "https://www.linkedin.com/in/nikunpatel"
+                    }
+                ],
+                "description": "Connector to transmit Gravity Form submissions to MAX",
+                "support": {
+                    "source": "https://github.com/unlock-com/gravityformsmax/tree/1.2.3",
+                    "issues": "https://github.com/unlock-com/gravityformsmax/issues"
+                }
             }
         ]
     }
